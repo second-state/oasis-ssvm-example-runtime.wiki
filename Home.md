@@ -3,7 +3,7 @@
 Use second-state/oasis-ssvm-runtime (official example-runtime will build fail because Cargo.lock outdated).
 
 ```bash
-> git clone --single-branch --branch migrate-deoxysii-rust git@github.com:second-state/oasis-ssvm-runtime.git
+> git clone --single-branch --branch master git@github.com:second-state/oasis-ssvm-runtime.git
 ```
 
 Folder struct
