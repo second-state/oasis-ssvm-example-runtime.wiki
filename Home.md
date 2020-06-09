@@ -1,15 +1,15 @@
-### How to run example-runtime `make test-e2e`
+### How to run oasis-ssvm-runtime `make test-e2e`
 
-Use second-state/example-runtime (official will build fail because Cargo.lock outdated).
+Use second-state/oasis-ssvm-runtime (official example-runtime will build fail because Cargo.lock outdated).
 
 ```bash
-> git clone --single-branch --branch migrate-deoxysii-rust git@github.com:second-state/example-runtime.git
+> git clone --single-branch --branch migrate-deoxysii-rust git@github.com:second-state/oasis-ssvm-runtime.git
 ```
 
 Folder struct
 ```bash
 ./
-└── example-runtime
+└── oasis-ssvm-runtime
 ```
 
 Inside official build environment
@@ -26,13 +26,13 @@ Inside official build environment
   bash
 ```
 
-We need prepare the `oasis-core-tools` before run example-runtime
+We need prepare the `oasis-core-tools` before run oasis-ssvm-runtime
 
 ```bash
-(docker) cd /code/example-runtime && make download-artifacts
+(docker) cd /code/oasis-ssvm-runtime && make download-artifacts
 ```
 
 Run `test-e2e`
 ```bash
-(docker) cd /code/example-runtime && make test-e2e
+(docker) cd /code/oasis-ssvm-runtime && make test-e2e
 ```
