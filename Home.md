@@ -32,6 +32,12 @@ We need prepare the `oasis-core-tools` before run oasis-ssvm-runtime
 (docker) cd /code/oasis-ssvm-runtime && make download-artifacts
 ```
 
+Build osaia-ssvm-runtime
+
+```bash
+(docker) cd /code/oasis-ssvm-runtime && make
+```
+
 Run `test-e2e`
 ```bash
 (docker) cd /code/oasis-ssvm-runtime && make test-e2e
