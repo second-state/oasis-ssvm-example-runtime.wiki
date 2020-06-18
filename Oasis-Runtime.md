@@ -1,6 +1,6 @@
 # Build Oasis & Run Gateway
 
-```
+```bash
 git clone https://github.com/oasisprotocol/oasis-core.git --branch v20.7
 git clone https://github.com/oasislabs/oasis-runtime.git
 
