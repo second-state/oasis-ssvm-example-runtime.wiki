@@ -18,6 +18,7 @@ docker run -it --rm \
   bash
 
 cd ~/code/oasis-runtime
+rustup target add x86_64-fortanix-unknown-sgx
 make -C ../oasis-core
 make symlink-artifacts OASIS_CORE_SRC_PATH=../oasis-core
 make
