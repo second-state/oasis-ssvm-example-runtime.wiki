@@ -45,6 +45,7 @@ web3.eth.getAccounts()
 - Command
 
 ```
+$ oasis chain
 $ npm install web3 truffle-hdwallet-provider
 $ node index.js
 accounts: ["0xB8b3666d8fEa887D97Ab54f571B8E5020c5c8b58"]
