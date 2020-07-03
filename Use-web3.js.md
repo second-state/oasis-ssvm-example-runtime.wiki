@@ -71,7 +71,7 @@ web3.eth.getBalance(0xB8b3666d8fEa887D97Ab54f571B8E5020c5c8b58) = 99999994899999
 
 ## Deploy contract on `oasis-runtime`
 
-```
+```javascript
 const Web3 = require("web3");
 const URL = 'http://localhost:8545';
 
@@ -148,7 +148,7 @@ const web3 = new Web3(provider);
 
 上面用的 sol 是：
 
-```
+```solidity
 pragma solidity >=0.4.22 <0.7.0;
 
 /**
