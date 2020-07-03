@@ -129,16 +129,15 @@ const web3 = new Web3(provider);
   console.log(`web3.eth.getBalance(${accounts[0]}) = ${balance}`);
 
   const contract = new web3.eth.Contract(abi);
-  await contract.deploy({
+  const deployment = await contract.deploy({
     data: bytecode,
   }).send({
     from: accounts[0],
   }).on('error', (err) => {
     console.log(`Deploy failed with error: ${err}`)
-  }).then((deployment) => {
-    console.log(`Factory deployed successfully, at address: ${deployment.options.address}`);
-    contract.options.address = deployment.options.address;
   });
+  contract.options.address = deployment.options.address;
+  console.log(`Factory deployed successfully, at address: ${deployment.options.address}`);
   await contract.methods.store(98).send({ from: accounts[0] });
   let r = await contract.methods.retreive().call();
   console.log(`r = ${JSON.stringify(r, null, 2)}`);
