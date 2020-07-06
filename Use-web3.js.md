@@ -1,6 +1,6 @@
 - `index.js`
 
-```
+```javascript
 const Web3 = require('web3');
 const HDWalletProvider = require('truffle-hdwallet-provider');
 // 0xB8b3666d8fEa887D97Ab54f571B8E5020c5c8b58
@@ -44,7 +44,7 @@ web3.eth.getAccounts()
 
 - Command
 
-```
+```bash
 $ oasis chain
 $ npm install web3 truffle-hdwallet-provider
 $ node index.js
