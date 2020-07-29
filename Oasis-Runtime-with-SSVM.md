@@ -1,6 +1,6 @@
-- 這裡會用 fork 過的 oasis-runtime & oasis-parity
-- docker image 是用 [secondstate/oasis-ssvm](https://hub.docker.com/repository/docker/secondstate/oasis-ssvm)
-- 可以送 ewasm tx ，並在 ssvm 內跑起來
+- Use oasis-runtime & oasis-parity with our patch
+- Use docker image [secondstate/oasis-ssvm](https://hub.docker.com/repository/docker/secondstate/oasis-ssvm)
+- Send wasm tx and run it in 
 
 ```
 git clone https://github.com/oasisprotocol/oasis-core.git --branch v20.7
@@ -19,7 +19,7 @@ docker run -it --rm \
   secondstate/oasis-ssvm \
   bash
 
-# 接下來都在 docker 裡面操作
+# in docker
 cd ~/code/oasis-runtime
 rustup target add x86_64-fortanix-unknown-sgx
 make -C ../oasis-core
@@ -28,7 +28,7 @@ make
 make run-gateway
 ```
 
-Gateway 開啟之後會看到：
+Log after running gateway:
 
 ```
  INFO  gateway/main > Starting the web3 gateway
@@ -37,7 +37,7 @@ Gateway 開啟之後會看到：
  INFO  gateway/main    > Web3 gateway is running
 ```
 
-接下來在另一個 shell 操作：
+In another shell:
 
 ```
 docker exec -it oasis-ssvm bash
@@ -46,9 +46,9 @@ npm install web3 truffle-hdwallet-provider
 node index.js
 ```
 
-> index.js from https://gist.github.com/dm4/f51356cc6c817a1f2cf3e942a4f18615/
+> `index.js` is from https://gist.github.com/dm4/f51356cc6c817a1f2cf3e942a4f18615/
 
-把 index.js 跑起來之後， gateway 的 shell 應該就會看到 SSVM 的 log ：
+After running `index.js`, you'll see SSVM log in the shell running gateway:
 
 ```
 result Ok(EvmcLoaderSucces)
