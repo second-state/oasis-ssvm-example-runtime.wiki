@@ -52,3 +52,8 @@
 ```bash
 ["0x00a329c0648769a73afac7f9381e08fb43dbea72"]
 ```
+
+- **Or** you can execute JS script as below
+```bash
+(docker-2) geth --exec 'loadScript("./geth_example3.js")' attach
+```
